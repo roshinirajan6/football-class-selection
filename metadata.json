@@ -1,0 +1,6 @@
+{
+  "name": "Springleaf Phoenix — Football Class Booking",
+  "description": "Mobile-first football academy class booking, package management, coach attendance, and PDPA-compliant administration platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
